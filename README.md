@@ -1,3 +1,20 @@
+<div align="center">
+
+# Complete Web3 Projects Development Bootcamp
+
+**Hands-on Web3 project development learning path.**
+
+<img alt="topic" src="https://img.shields.io/badge/topic-web3-064e3b?style=flat-square">
+<img alt="maintainer" src="https://img.shields.io/badge/maintainer-Dea%20Saka%20Kurnia%20Putra-0f766e?style=flat-square">
+<img alt="stars" src="https://img.shields.io/github/stars/DSKPutra/Complete-Web3-Projects-Development-Bootcamp?style=flat-square&color=facc15">
+<img alt="last commit" src="https://img.shields.io/github/last-commit/DSKPutra/Complete-Web3-Projects-Development-Bootcamp?style=flat-square">
+
+Maintained by [Dea Saka Kurnia Putra](https://github.com/DSKPutra) - AI Security & Blockchain - [PutraTalks](https://putratalks.vercel.app/)
+
+</div>
+
+---
+
 # Complete Web3 Projects Development Bootcamp by Dea Saka Kurnia Putra
 
 Welcome to the Complete Web3 Projects Development Bootcamp by Dea Saka Kurnia Putra repository! This is a handpicked collection of inspiring and educational Web3 projects, perfect for those who are new to the ecosystem or those looking to expand their understanding. If you're new to Web3, don't worry – there's plenty to learn and a great community ready to help. So, let's dive in!
